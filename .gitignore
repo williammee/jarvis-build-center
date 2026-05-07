@@ -1,0 +1,7 @@
+~$*.docx
+__pycache__/
+*.pyc
+.env
+.venv/
+jarvis-build-center/
+*.ndjson

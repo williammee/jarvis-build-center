@@ -1,0 +1,10 @@
+# Jarvis → SQL Server Ingestion Pipeline
+# Install with: pip install -r requirements_sqlserver.txt
+#
+# Also required (OS-level, not pip):
+#   ODBC Driver 17 for SQL Server  — https://aka.ms/downloadmsodbcsql
+#   or
+#   ODBC Driver 18 for SQL Server
+
+# SQL Server ODBC driver wrapper
+pyodbc>=5.1.0
